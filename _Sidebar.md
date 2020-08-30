@@ -1,6 +1,6 @@
 ##  🚪 Guide
 
-[Enviroment](http://naver.com)
+[Guide](http://naver.com)
 
 ##  📃 Ground Rule
 
