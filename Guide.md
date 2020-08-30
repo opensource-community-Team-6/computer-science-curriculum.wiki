@@ -17,10 +17,6 @@
 
    `npm i` or `npm install`
 
-*  node_modules 설치
-
-   `npm i` or `npm install`
-
 *  서버 시작
 
    `npm run s`
