@@ -1,3 +1,3 @@
 ###  📃 Ground Rule
 ---
-* 테스트
+[googlelink]: https://google.com "Go google"
