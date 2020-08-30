@@ -1,5 +1,3 @@
 ##  📃 Ground Rule
 
-Link: [Google][googlelink]
-
-[googlelink]: https://google.com "Go google"
+Commit Guide
