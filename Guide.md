@@ -26,15 +26,18 @@
 ## Add Issue
    * [이슈](https://github.com/opensource-community-Team-6/computer-science-curriculum) 페이지로 이동합니다.
    * New issue 버튼을 클릭합니다.
-   * 작성 예시)
+   * 작성 예시
+
 ![image](https://user-images.githubusercontent.com/49256790/91652069-ab84ef80-eace-11ea-84e4-4918ea5b5dec.png)
 
    * Assignees 등록
      본인 아이디를 선택합니다.
+
 ![image](https://user-images.githubusercontent.com/49256790/91652093-d8390700-eace-11ea-8f18-3c5a21d637cd.png)
 
    * Label 등록
      이슈 상황에 맞는 라벨을 등록합니다.
+
 ![image](https://user-images.githubusercontent.com/49256790/91652132-04548800-eacf-11ea-86c7-d5e386a0a515.png)
 
 
