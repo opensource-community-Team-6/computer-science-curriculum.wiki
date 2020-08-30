@@ -1,6 +1,6 @@
 ##  🚪 Guide
 
-Commit Guide
+Guide
 
 ##  📃 Ground Rule
 
