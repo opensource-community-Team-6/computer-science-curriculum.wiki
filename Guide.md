@@ -101,6 +101,6 @@
      Confirm merge 클릭
      충돌이 있으면 충돌을 해결하고 merge 없으면 바로 merge
 
-   * develop 브랜치를 커밋을 확인하면 merge된것을 확인할 수 있음
+   * develop 브랜치의 커밋을 확인하면 merge된것을 확인할 수 있음
 
    * [예시](https://github.com/opensource-community-Team-6/computer-science-curriculum/pull/5)
