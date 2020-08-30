@@ -1,2 +1,2 @@
-## 📃 Ground Rule
+###  📃 Ground Rule
 ***
