@@ -100,3 +100,5 @@
      Merge Pull request 버튼 클릭
      Confirm merge 클릭
      충돌이 있으면 충돌을 해결하고 merge 없으면 바로 merge
+
+   * [예시](https://github.com/opensource-community-Team-6/computer-science-curriculum/pull/5)
