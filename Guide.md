@@ -102,6 +102,7 @@
        풀리퀘스트에 대한 댓글(건의/요청)
      
    * Pull Request 받기
+
      Merge Pull request 버튼 클릭
      Confirm merge 클릭
      충돌이 있으면 충돌을 해결하고 merge 없으면 바로 merge
