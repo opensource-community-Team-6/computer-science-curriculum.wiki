@@ -94,9 +94,11 @@
 
    * Review & Comment
      - Review
+
        Pull request의 Files change탭을 클릭하여 업데이트된 코드를 확인할 수 있음
 
      - Comment
+
        풀리퀘스트에 대한 댓글(건의/요청)
      
    * Pull Request 받기
