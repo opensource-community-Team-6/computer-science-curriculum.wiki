@@ -45,7 +45,7 @@
    
    * 브랜치 만들기
 
-       - 브랜치 규칙 : {본인이름or닉네임}/{feature/fix/refactor}#{이슈번호}
+       - 브랜치 규칙 : {본인이름or닉네임}/{feature/modify/fix/refactor}#{이슈번호}
        ```
           예시:) 기능추가 이슈 : jojeongje/feature#1
                  기능수정 이슈 : jojeongje/modify#2
