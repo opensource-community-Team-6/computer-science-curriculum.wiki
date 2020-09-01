@@ -48,8 +48,9 @@
        - 브랜치 규칙 : {본인이름or닉네임}/{feature/fix/refactor}#{이슈번호}
        ```
           예시:) 기능추가 이슈 : jojeongje/feature#1
-                 버그수정 이슈 : jojeongje/fix#2
-                 리팩토링 이슈 : jojoengje/refactor#3 
+                 기능수정 이슈 : jojeongje/modify#2
+                 버그수정 이슈 : jojeongje/fix#3
+                 리팩토링 이슈 : jojoengje/refactor#4 
        ```
        - `git branch jojeongje/feature#1`
 
