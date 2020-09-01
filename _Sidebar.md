@@ -4,4 +4,4 @@
 
 ##  📃 Ground Rule
 
-Commit Guide
+Ground Rule
