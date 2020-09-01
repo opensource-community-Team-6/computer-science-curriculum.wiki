@@ -4,6 +4,6 @@
 
 [git/GitHub 활용](https://docs.google.com/presentation/d/1Gw_l-Yp8q7cLpcEQE2PkqU4Lumd_A-bNLo1vW3oeAdA/edit#slide=id.p)
 
-##  📃 Ground Rule
+##  📃 Document
 
-Ground Rule
+회의록
