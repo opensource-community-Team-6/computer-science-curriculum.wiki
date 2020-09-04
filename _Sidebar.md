@@ -13,4 +13,5 @@
 ##  📃 Document
 
 [회의록](https://github.com/opensource-community-Team-6/computer-science-curriculum/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 [회고록](https://github.com/opensource-community-Team-6/computer-science-curriculum/wiki/회고록)
