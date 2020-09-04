@@ -65,9 +65,9 @@
    
      `git add .`
    *  commit
-       - 커밋 규칙 : [#{이슈번호}] {feat/fix/refactor/modify/chore} - {내용}
+       - 커밋 규칙 : [#{이슈번호}] {feat/fix/refactor/modify/chore}: {내용}
        ```
-          예시:) [#1] feat - 타이틀 수정
+          예시:) [#1] feat: 타이틀 수정
        ```
        - `git commit -m "[#1] feat: 타이틀 수정"`
 
