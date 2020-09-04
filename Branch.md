@@ -11,4 +11,4 @@
 ```
 
 ## Branch 전략
-![image](https://user-images.githubusercontent.com/49256790/92233141-b2ef3300-eeea-11ea-89e1-6e47b0ee0b9f.png)
+![image](https://user-images.githubusercontent.com/49256790/92291476-d601fd00-ef53-11ea-9ad0-30585cd585e8.png)
