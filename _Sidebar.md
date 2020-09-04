@@ -6,6 +6,7 @@
 
 ##  📜 Rule
 
+[커밋](https://github.com/opensource-community-Team-6/computer-science-curriculum/wiki/Commit)
 [브랜치](https://github.com/opensource-community-Team-6/computer-science-curriculum/wiki/Branch)
 
 ##  📃 Document
