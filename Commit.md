@@ -4,5 +4,6 @@
    [#{{이슈번호}}] {feat/fix/refactor/modify/chore}: {{내용}}
 
 ```
-   예시:) [#1] feat: 타이틀 수정
+   예시:) [#1] feat: 학점 표시 기능
+
 ```
